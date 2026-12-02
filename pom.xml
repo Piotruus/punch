@@ -13,7 +13,7 @@
     </properties>
     <repositories>
         <repository><id>papermc</id><url>https://repo.papermc.io/repository/maven-public/</url></repository>
-        <repository><id>fancyplugins</id><url>https://repo.fancyplugins.de/releases</url></repository>
+        <repository><id>fancyinnovations</id><url>https://repo.fancyinnovations.com/releases</url></repository>
     </repositories>
     <dependencies>
         <dependency>
