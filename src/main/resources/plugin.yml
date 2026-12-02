@@ -1,0 +1,14 @@
+name: NpcPush
+version: 1.0
+main: pl.npcpush.NpcPush
+api-version: "1.21"
+depend: [FancyNpcs]
+commands:
+  npcpush:
+    description: Ustawienia odpychania od NPC
+    usage: /npcpush <reload|set|npc|info>
+permissions:
+  npcpush.admin:
+    default: op
+  npcpush.bypass:
+    default: false

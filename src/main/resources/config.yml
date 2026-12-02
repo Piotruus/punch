@@ -1,0 +1,44 @@
+# Jak często sprawdzać graczy (w tickach). 1 = najpłynniej.
+interval-ticks: 1
+
+# Promień (w kratkach, w poziomie) od NPC, w którym gracz jest odpychany.
+radius: 0.75
+
+# Siła odepchnięcia w poziomie (od NPC).
+horizontal: 0.6
+
+# Podskok przy odepchnięciu (oś Y). 0 = brak.
+vertical: 0.25
+
+# Maksymalna różnica wysokości gracz-NPC, żeby w ogóle działało.
+max-y-diff: 2.0
+
+# Cooldown między odepchnięciami tego samego gracza (ms). 0 = bez.
+cooldown-ms: 0
+
+# Czy odpychać graczy w trybie kreatywnym/spectator.
+affect-creative: true
+
+# Dźwięk przy odepchnięciu ("" = brak), np. ENTITY_PLAYER_ATTACK_KNOCKBACK
+sound: ""
+sound-volume: 1.0
+sound-pitch: 1.0
+
+# Napis na środku ekranu przy odepchnięciu (kolory przez &)
+title:
+  enabled: true
+  title: "&cNie zbliżaj sie do &4NPC"
+  subtitle: ""
+  fade-in-ms: 0
+  stay-ms: 1000
+  fade-out-ms: 300
+  # Co ile ms wysyłać napis ponownie, gdy gracz dalej stoi przy NPC
+  resend-ms: 400
+
+# Nadpisania per NPC (po nazwie NPC z FancyNpcs). Możesz też ustawić komendą.
+# npcs:
+#   spawn_guard:
+#     radius: 1.2
+#     horizontal: 1.0
+#     vertical: 0.4
+npcs: {}
